@@ -37,7 +37,7 @@ Diagnosis only yields "probably" or "needs work"; the final call comes from open
 Detect the environment first (Windows registry beats a full disk search):
 
 ```powershell
-Get-ItemProperty HKLM:\SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\*`,
+Get-ItemProperty HKLM:\SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\*,
   HKLM:\SOFTWARE\WOW6432Node\Microsoft\Windows\CurrentVersion\Uninstall\* -EA SilentlyContinue |
   Where-Object { $_.DisplayName -match 'Tianzheng|AutoCAD|GstarCAD|ZWCAD' } |
   Select-Object DisplayName, DisplayVersion
