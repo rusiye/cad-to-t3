@@ -1,0 +1,15 @@
+# drawings and intermediate output never belong in the repo
+*.dwg
+*.dxf
+*.dxfb
+*.bak
+before*.json
+after*.json
+checklist*.csv
+
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.DS_Store
+Thumbs.db
